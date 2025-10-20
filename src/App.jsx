@@ -1,15 +1,8 @@
-
+import Hero from "./sections/Hero"
 
 function App() {
-
   return (
-    <main>
-      <div>
-        <h1>
-          Hello world!
-        </h1>
-      </div>
-    </main>
+    <Hero />
   )
 }
 
